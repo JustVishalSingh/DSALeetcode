@@ -8,17 +8,19 @@ public:
         while(j<n){
             hash[s[j]-'A']++;
             maxFreq=max(maxFreq, hash[s[j]-'A']);
-            while(((j-i+1)-maxFreq)>k){
-                hash[s[i]-'A']--;
-                maxFreq=0;
-                for(int k=0; k<26; k++){
-                    maxFreq=max(maxFreq, hash[k]);
-                }
+            // while(((j-i+1)-maxFreq)>k){
+            //     hash[s[i]-'A']--;
+            //     maxFreq=0;
+            //     for(int k=0; k<26; k++){
+            //         maxFreq=max(maxFreq, hash[k]);
+            //     }
+            //     i++;
+            // }
+            if(((j-i+1)-maxFreq)>k){
+                hash[s[i] - 'A']--;
                 i++;
             }
-            if(((j-i+1)-maxFreq)<=k){
-                maxLen=max(maxLen, j-i+1);
-            }
+            maxLen=max(maxLen, j-i+1);
             j++;
         }
         return maxLen;

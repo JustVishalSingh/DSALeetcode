@@ -2,10 +2,10 @@ class Solution {
 public:
     int characterReplacement(string s, int k) {
         int maxLen=0, maxFreq=0;
-        int i=0, j=0;
+        int i=0;
         int n=s.size();
         vector<int> hash(26, 0);
-        while(j<n){
+        for(int j=0; j<n; j++){
             hash[s[j]-'A']++;
             maxFreq=max(maxFreq, hash[s[j]-'A']);
             // while(((j-i+1)-maxFreq)>k){
@@ -21,7 +21,6 @@ public:
                 i++;
             }
             maxLen=max(maxLen, j-i+1);
-            j++;
         }
         return maxLen;
     }

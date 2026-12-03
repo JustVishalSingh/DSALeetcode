@@ -55,6 +55,7 @@
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1539-kth-missing-positive-number) |
+| [1901-find-a-peak-element-ii](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/JustVishalSingh/DSALeetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
@@ -76,6 +77,7 @@
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1539-kth-missing-positive-number) |
+| [1901-find-a-peak-element-ii](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -302,6 +304,7 @@
 | [0048-rotate-image](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [1901-find-a-peak-element-ii](https://github.com/JustVishalSingh/DSALeetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Dancing Links
 |  |
 | ------- |

@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0018-4sum) |
@@ -168,6 +169,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
@@ -391,4 +393,8 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0102-binary-tree-level-order-traversal) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/JustVishalSingh/DSALeetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->

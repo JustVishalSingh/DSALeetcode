@@ -2,26 +2,21 @@ class Solution {
 public:
     string reverseWords(string s) {
         int n=s.size();
-        int i=n-1, j=n-1;
+        int i=n-1;
         string ans="";
         while(i>=0){
-            if(s[i]==' '|| i==0){
-                string rw="";
-                while(j>=i){
-                    if(s[j]!=' '){
-                        rw+=s[j];
-                    }
-                    j--;
-                }
-                reverse(rw.begin(), rw.end());
-                if(ans==""|| rw==""){
-                    ans+=rw;
-                }
-                else{
-                    ans=ans+' '+rw;
-                }
+            while(i>=0 && s[i]==' '){
+                i--;
             }
-            i--;
+            if(i<0) break;
+            int j=i;
+            while(i>=0 && s[i]!=' '){
+                i--;
+            }
+            if (!ans.empty()) {
+                ans += ' ';
+            }
+            ans.append(s, i + 1, j - i);
         }
         return ans;
     }
